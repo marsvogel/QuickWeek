@@ -29,10 +29,11 @@ them rots the moment the code changes. Rationale belongs in the commit message
 or the pull-request description, where it stays attached to the change that
 motivated it.
 
-The exception is comments a tool acts on. Keep the `# vX.Y.Z` marker next to a
-SHA-pinned action — Dependabot parses it to resolve and bump the pin — and keep
-directives such as `// swiftlint:disable`. `// MARK:` section markers are
-navigation, not explanation, and may stay.
+The exception is comments a tool acts on: keep directives such as
+`// swiftlint:disable`. Keep the `# vX.Y.Z` marker next to a SHA-pinned action
+too — it names the release the SHA stands for, so a manual update knows where
+it starts. `// MARK:` section markers are navigation, not explanation, and may
+stay.
 
 If a piece of code needs a comment to be understood, rename or restructure it
 instead.
